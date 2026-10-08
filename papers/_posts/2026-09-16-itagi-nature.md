@@ -11,6 +11,8 @@ page:
 doi: 10.1038/s41586-026-11035-z
 image: /images/papers/Itagi-2026-Nature.png
 featured: true
+media1: Fred Hutch News Release
+media1url: https://www.fredhutch.org/en/news/releases/2026/09/genomic-architecture-bladder-cancer.html
 ---
 
 # Abstract
