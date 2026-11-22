@@ -11,6 +11,7 @@ image: /images/people/Mohamed-Adil.jpg
 email: madil@fredhutch.org
 alumni: true
 date: 2026-03-15
+newposition: Staff Scientist in Nelson Lab
 ---
 
 I am a Master student in the [Department of Laboratory Medicine & Pathology](http://depts.washington.edu/labweb/Education/Master/) at the University of Washington. 

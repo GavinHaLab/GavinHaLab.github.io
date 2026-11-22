@@ -4,10 +4,13 @@ title: Aditya Pawar
 position: Bioinformatics Analyst II
 category: Staff
 joined: June 2025
-handle: pchandra
+left: November 2026
+handle: apawar
 image: /images/people/Aditya-Pawar.jpg
 email: apawar@fredhutch.org
-alumni: false
+alumni: true
+date: 2026-10-31
+newposition: Data Scientist I
 order: 4
 ---
 
