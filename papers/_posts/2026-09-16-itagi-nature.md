@@ -6,8 +6,8 @@ authorsLab: Pushpa Itagi, Samantha Schuster, Thomas Persse, Alan Min, Robert Pat
 year: 2026
 authorshort: Itagi et al.
 journal: Nature
-vol: 
-page: 
+vol: 659(8139)
+page: 216-227
 doi: 10.1038/s41586-026-11035-z
 image: /images/papers/Itagi-2026-Nature.png
 featured: true
